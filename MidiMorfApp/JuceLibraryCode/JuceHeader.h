@@ -46,7 +46,7 @@ namespace ProjectInfo
 {
     const char* const  projectName    = "MidiMorfApp";
     const char* const  companyName    = "Retro Relic";
-    const char* const  versionString  = "3.1.1";
-    const int          versionNumber  = 0x30101;
+    const char* const  versionString  = "3.1.2";
+    const int          versionNumber  = 0x30102;
 }
 #endif

@@ -806,9 +806,12 @@ private:
 
     void showEditPanel()
     {
+        // Parent the box inside the app: as its own desktop window (nullptr)
+        // iPad placed it off to the left and outside taps never closed it.
+        auto* top = getTopLevelComponent();
         juce::CallOutBox::launchAsynchronously (std::make_unique<EditPanel> (*this),
-                                                editButton.getScreenBounds(),
-                                                nullptr);
+                                                top->getLocalArea (&editButton, editButton.getLocalBounds()),
+                                                top);
     }
 
     EventRouter& eventRouter;
